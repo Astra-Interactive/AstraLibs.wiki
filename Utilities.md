@@ -1,4 +1,3 @@
-# Astra Utilities
 This page contains basic utilities of AstraLibs
 ### Enums
 With AstraLibs you can easily iterate through enums
