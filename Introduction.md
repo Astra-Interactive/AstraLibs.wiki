@@ -1,4 +1,3 @@
-# Home
 Welcom to the AstraLibs wiki! (Under construction)
 
 AstraLibs is a kotlin library for spigot-based minecraft servers.
