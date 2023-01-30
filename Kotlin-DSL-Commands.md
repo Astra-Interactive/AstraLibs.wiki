@@ -11,7 +11,7 @@ commands:
 Now it's time to create command. You need to register it in your plugin. Do it anywhere you want
 ```kotlin
 // Registering command
-AstraLibs.instance.registerCommand("egive") {
+AstraLibs.instance.registerCommand("giveitem") {
     // Getting player as an argument
     val player = argument(0) {
         // Here player is parsed
