@@ -22,10 +22,10 @@ implementation("ru.astrainteractive.astralibs:spigot-core:<version>")
 # Getting started
 ### Make AstraLibs remember your plugin
 ```kotlin
-class MuPlugin: JavaPlugin(){
+class MyPlugin: JavaPlugin(){
     override fun onEnable(){
         AstraLibs.rememberPlugin(this)
-        Logger.prefix = "AstraTemplate
+        Logger.setupWithSpigot("AstraLibsShowcase",this)
     }
 }
 ```
