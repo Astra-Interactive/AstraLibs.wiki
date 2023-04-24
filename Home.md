@@ -1,10 +1,7 @@
-Welcome to the AstraLibs wiki! (Under construction)
+## Welcome to the AstraLibs wiki! (Under construction)
 
-AstraLibs is a kotlin library for spigot-based minecraft servers.
+### AstraLibs is a kotlin library for `(not only)` spigot-based minecraft servers.
 
-It also containse ktx module which is based only on kotlin without spigot dependencies.
+It contains ktx module which is based only on kotlin, so you can use it in JVM enviroment
 
-The wiki contains the following pages:
-- [Introduction](https://github.com/Astra-Interactive/AstraLibs/wiki) - This page
-- [Getting started](https://github.com/Astra-Interactive/AstraLibs/wiki/Getting-started)
-- [Utilities](https://github.com/Astra-Interactive/AstraLibs/wiki/Utilities)
+Select something from navigation to open wiki page
