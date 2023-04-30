@@ -18,6 +18,8 @@ fun func() {
 }
 ```
 
+## Mutable Configuration
+
 But what if we want it to be mutable?
 
 ```kotlin
